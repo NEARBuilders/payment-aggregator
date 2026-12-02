@@ -1,6 +1,6 @@
 <div align="center">
 
-<h1 style="font-size: 4.25rem; font-weight: 800; line-height: 1; margin: 0;">pay.everything.dev</h1>
+<h1 style="font-size: 4.25rem; font-weight: 800; line-height: 1; margin: 0;">payment-aggregator</h1>
 
 Payment aggregator — unified payment routing for Stripe, PingPay, and more.
 
